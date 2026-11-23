@@ -1,6 +1,5 @@
 
 const params = new URLSearchParams(location.search);
-// Para probar: index.html?fecha=2026-12-03
 const hoy = params.has("fecha")
   ? new Date(params.get("fecha") + "T00:00:00")
   : new Date();
@@ -13,8 +12,8 @@ const modalMensaje = document.getElementById("modal-mensaje");
 
 function abrirModal(n) {
   modalTitulo.textContent = "Día " + n;
-  modalFoto.src = `fotos/dia${n}.jpg`;
-  modalFoto.alt = "Foto del día " + n;
+  modalFoto.src = `fotos/day${n}.jpg`;
+  modalFoto.alt = "Picture of day " + n;
   modalMensaje.textContent = mensajes[n - 1] ?? "";
   modal.classList.remove("oculto");
 }
