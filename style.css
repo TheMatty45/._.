@@ -17,7 +17,7 @@ body {
 }
 
 .casilla {
-  background-image: url("adri-ire.jpeg");
+  background-image: url("adri-ire.jpeg"); /*Cambiar más adelante a la imagen global*/
   background-size: 600% 400%;
   position: relative;
   outline: 1px solid rgba(0, 0, 0, 0.4);
