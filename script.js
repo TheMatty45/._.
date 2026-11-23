@@ -1,4 +1,3 @@
-let mensajes = [];
 
 const params = new URLSearchParams(location.search);
 // Para probar: index.html?fecha=2026-12-03
