@@ -12,7 +12,7 @@ const modalMensaje = document.getElementById("modal-mensaje");
 
 function abrirModal(n) {
   modalTitulo.textContent = "Día " + n;
-  modalFoto.src = `fotos/day${n}.jpg`;
+  modalFoto.src = `pictures/day${n}.jpg`;
   modalFoto.alt = "Picture of day " + n;
   modalMensaje.textContent = mensajes[n - 1] ?? "";
   modal.classList.remove("oculto");
